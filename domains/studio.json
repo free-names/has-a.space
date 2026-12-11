@@ -1,0 +1,10 @@
+{
+    "owner": {
+        "username": "zonerwork-stack",
+        "email": "zoner.work@gmail.com"
+    },
+    "records": {
+        "A": ["161.33.44.168"]
+    },
+    "proxied": false
+}
