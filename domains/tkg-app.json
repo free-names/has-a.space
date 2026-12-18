@@ -1,0 +1,9 @@
+{
+    "description": "TKG-app - Non-commercial educational web application",
+    "owner": {
+        "username": "aswellas18-ken"
+    },
+    "records": {
+        "CNAME": "custom-domains.chatgpt.site"
+    }
+}
