@@ -1,1 +1,9 @@
-
+{
+    "owner": {
+        "username": "reifenandy"
+    },
+    "records": {
+        "CNAME": "custom-domains.chatgpt.site"
+    },
+    "proxied": false
+}
